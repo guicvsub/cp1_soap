@@ -6,4 +6,4 @@ GRUPO:
 # Guilherme Santiago – RM552321
 # Miguel Leal Tasso – RM553009
 # Joao Victor Seixas – RM553888
-# vLucca Enrico – RM553678
+# Lucca Enrico – RM553678
