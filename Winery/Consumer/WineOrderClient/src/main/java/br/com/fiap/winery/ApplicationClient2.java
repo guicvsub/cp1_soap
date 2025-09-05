@@ -21,7 +21,7 @@ public class ApplicationClient2 {
         Service service2 = Service.create(url2, qName2);
         WineStockService wineStockService = service.getPort(WineStockService.class);
         WineryWarningService wineWarningService = service2.getPort(WineryWarningService.class);
-        String order = wineStockService.placeOrder("teste", 10);
+        String order = wineStockService.placeOrder("Cabernet Reserva", 10);
         System.out.println(order);
         String warn = wineWarningService.sendWarn();
         System.out.println(warn);
